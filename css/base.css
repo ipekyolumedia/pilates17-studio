@@ -1,0 +1,26 @@
+@font-face{font-family:"Red Hat Display";font-weight:300 700;font-display:swap;src:url(../fonts/rhd-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Red Hat Display";font-weight:300 700;font-display:swap;src:url(../fonts/rhd.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --gece:#141d25;--celik:#3c5468;--celik-ac:#a9bccb;--sis:#e8edf1;--beyaz:#fff;
+  --metin:#1b252e;--soluk:#53626f;--cizgi:#cfd8df;
+  --ahsap:#96581f;--ahsap-koyu:#7d4715;
+  --iyi:#1f6349;--iyi-z:#e0f0e8;--az:#7d5200;--az-z:#fbeed3;--dolu:#8a3630;--dolu-z:#f6e3e1;
+  --r:14px;--yumusak:cubic-bezier(.2,.8,.2,1);--kenar:clamp(20px,5vw,72px)
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:400 1.0625rem/1.6 "Red Hat Display",system-ui,sans-serif;color:var(--metin);background:var(--beyaz)}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-weight:400;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #d98f45;outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.atla{position:absolute;left:-999px;top:8px;background:#fff;padding:12px 18px;z-index:99}.atla:focus{left:8px}
+.gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.d{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:99px;border:1.5px solid transparent;font-weight:600;text-decoration:none;text-align:center;line-height:1.25;transition:background .25s,color .25s,border-color .25s,transform .25s var(--yumusak)}
+.d:active{transform:scale(.97)}
+.d-ana{background:var(--ahsap);color:#fff}.d-ana:hover{background:var(--ahsap-koyu)}
+.d-bos{border-color:currentColor;background:none}.d-bos:hover{background:rgba(120,145,165,.18)}
+.d:disabled{opacity:.45;cursor:not-allowed}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
